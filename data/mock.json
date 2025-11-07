@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Leather Backpack",
+    "description": "Handcrafted leather backpack with adjustable straps, perfect for travel or daily use.",
+    "image": "images/leather-backpack.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Wireless Bluetooth Speaker",
+    "description": "Compact yet powerful sound with up to 10 hours of battery life.",
+    "image": "images/bluetooth-speaker.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Minimalist Wooden Desk Lamp",
+    "description": "Modern design lamp made from oak wood with dimmable LED light.",
+    "image": "images/wooden-lamp.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Artisan Ceramic Mug",
+    "description": "Each mug is hand-painted with unique patterns and a rustic finish.",
+    "image": "images/ceramic-mug.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Ergonomic Wireless Mouse",
+    "description": "Designed for comfort and precision, ideal for work or gaming.",
+    "image": "images/wireless-mouse.jpg"
+  }
+]
